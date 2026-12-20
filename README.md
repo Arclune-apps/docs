@@ -17,15 +17,11 @@ Launchpad and your wallet. These pages describe only what the app does today.
 | [troubleshooting.md](troubleshooting.md) | Common problems |
 | [glossary.md](glossary.md) · [faq.md](faq.md) | Terms and short answers |
 
-## Related
-
-| Repository | What it holds |
-| :--- | :--- |
-| [contracts](https://github.com/Arclune-apps/contracts) | The Launchpad token source and a script that rebuilds its bytecode |
-| [api](https://github.com/Arclune-apps/api) | The public read API |
-| [interfaces](https://github.com/Arclune-apps/interfaces) | The ABI and the contract addresses |
-| [verify](https://github.com/Arclune-apps/verify) | Checks that an address is an Arclune token |
+The app is at [arclune-apps.vercel.app](https://arclune-apps.vercel.app), the public API at
+`https://arclune-apps.vercel.app/api` ([reference](https://github.com/Arclune-apps/api)), and the Launchpad token source
+in [contracts](https://github.com/Arclune-apps/contracts). Arclune runs on Robinhood Chain mainnet (chain ID 4663) and its
+development network (46630).
 
 ## License
 
-[MIT](LICENSE)
+MIT
