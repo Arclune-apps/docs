@@ -1,6 +1,6 @@
 # Arclune docs
 
-How [Arclune](https://arclune-app.vercel.app) works: networks, data sources, swaps, routing, liquidity, lending, the
+How [Arclune](https://arclune-apps.vercel.app) works: networks, data sources, swaps, routing, liquidity, lending, the
 Launchpad and your wallet. These pages describe only what the app does today.
 
 ## Pages
